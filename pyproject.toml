@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "disc-finder"
+version = "0.1.0"
+description = "CLI tool to discover cheap house music vinyl from Discogs sellers"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.9",
+    "rich>=13.0",
+    "requests>=2.28",
+    "rapidfuzz>=3.0",
+]
+
+[project.scripts]
+disc-finder = "disc_finder.__main__:main"
